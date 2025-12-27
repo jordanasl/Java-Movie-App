@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4962100c-d0a3-448f-8930-2e998309a824" name="Changes" comment="1 commit">
+      <change afterPath="$PROJECT_DIR$/src/gui/TitlesViewer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+<<<<<<< HEAD
+      <change beforePath="$PROJECT_DIR$/movies_series.txt" beforeDir="false" afterPath="$PROJECT_DIR$/movies_series.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/AddContent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/AddContent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/gui/SubscriberGUI.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test.txt" beforeDir="false" />
+=======
+      <change beforePath="$PROJECT_DIR$/src/api/Content.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Content.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Episode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Episode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Favorite.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Favorite.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Login.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Login.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Register.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Register.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Review.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Review.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/ReviewStatistics.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/ReviewStatistics.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Search.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Search.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Season.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Season.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/Series.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/Series.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/api/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/api/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user_credentials.txt" beforeDir="false" afterPath="$PROJECT_DIR$/user_credentials.txt" afterDir="false" />
+>>>>>>> origin/main
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JUnit4 Test Class" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="github-classroom[bot] &lt;66690702+github-classroom[bot]@users.noreply.github.com&gt;" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">
+    <option name="selectedUrlAndAccountId">
+      <UrlAndAccount>
+        <option name="accountId" value="180b610c-52cb-440d-bf8b-472422f5be36" />
+        <option name="url" value="https://github.com/auth-csd-oop-2023/mytv-4377-4440.git" />
+      </UrlAndAccount>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectId" id="2XVC4ip36KyWLXXhPKCRj0t46sa" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit4&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit4&quot;: &quot;&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="api" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="All in MyTV (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="MyTV" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in MyTV (3)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="MyTV" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in MyTV (4)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="MyTV" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in MyTV (5)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="MyTV" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in MyTV" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="MyTV" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in MyTV" />
+        <item itemvalue="JUnit.All in MyTV (1)" />
+        <item itemvalue="JUnit.All in MyTV (5)" />
+        <item itemvalue="JUnit.All in MyTV (4)" />
+        <item itemvalue="JUnit.All in MyTV (3)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4962100c-d0a3-448f-8930-2e998309a824" name="Changes" comment="" />
+      <created>1698704670560</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1698704670560</updated>
+    </task>
+    <task id="LOCAL-00001" summary="1 commit">
+      <created>1704225943401</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1704225943401</updated>
+    </task>
+    <task id="LOCAL-00002" summary="2 commit">
+      <created>1704309372522</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1704309372522</updated>
+    </task>
+    <task id="LOCAL-00003" summary="2 commit">
+      <created>1704309647936</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1704309647937</updated>
+    </task>
+    <task id="LOCAL-00004" summary="2 commit">
+      <created>1704315047051</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1704315047051</updated>
+    </task>
+    <task id="LOCAL-00005" summary="2 commit">
+      <created>1704317886217</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1704317886217</updated>
+    </task>
+    <task id="LOCAL-00006" summary="2 commit">
+      <created>1704318086067</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1704318086067</updated>
+    </task>
+    <task id="LOCAL-00007" summary="2 commit">
+      <created>1704318647571</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1704318647571</updated>
+    </task>
+    <task id="LOCAL-00008" summary="1 commit">
+      <created>1704330872405</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1704330872405</updated>
+    </task>
+    <task id="LOCAL-00009" summary="1 commit">
+      <created>1704332806933</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1704332806933</updated>
+    </task>
+    <task id="LOCAL-00010" summary="1 commit">
+      <created>1704383458873</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1704383458873</updated>
+    </task>
+    <task id="LOCAL-00011" summary="1 commit">
+      <created>1704383862964</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1704383862964</updated>
+    </task>
+    <task id="LOCAL-00012" summary="1 commit">
+      <created>1704401865544</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1704401865544</updated>
+    </task>
+    <task id="LOCAL-00013" summary="1 commit">
+      <created>1704458009698</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1704458009698</updated>
+    </task>
+    <task id="LOCAL-00014" summary="1 commit">
+      <created>1704466774436</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1704466774436</updated>
+    </task>
+    <task id="LOCAL-00015" summary="1 commit">
+      <created>1704560910467</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1704560910467</updated>
+    </task>
+    <task id="LOCAL-00016" summary="1 commit">
+      <created>1704565212913</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1704565212913</updated>
+    </task>
+    <task id="LOCAL-00017" summary="1 commit">
+      <created>1704566186890</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1704566186890</updated>
+    </task>
+    <task id="LOCAL-00018" summary="1 commit">
+      <created>1704566748109</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1704566748109</updated>
+    </task>
+    <task id="LOCAL-00019" summary="1 commit">
+      <created>1704574832656</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1704574832656</updated>
+    </task>
+    <task id="LOCAL-00020" summary="1 commit">
+      <created>1704588751984</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1704588751984</updated>
+    </task>
+    <task id="LOCAL-00021" summary="1 commit">
+      <created>1704638225861</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1704638225861</updated>
+    </task>
+    <task id="LOCAL-00022" summary="1 commit">
+      <created>1704640667446</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1704640667446</updated>
+    </task>
+    <task id="LOCAL-00023" summary="1 commit">
+      <created>1704659859447</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1704659859447</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="2 commit" />
+    <MESSAGE value="1 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="1 commit" />
+  </component>
+</project>
